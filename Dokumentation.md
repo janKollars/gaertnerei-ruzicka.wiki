@@ -1,1 +1,0 @@
-Hier befinden sich diverse Anleitungen und Erklärungen.
